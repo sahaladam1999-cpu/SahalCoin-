@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<meta name="description" content="SAHALCOIN (SHC) — an early-stage blockchain learning and development project.">
+<title>SAHALCOIN — Building the Next Step</title>
+<style>
+:root{--bg:#080d18;--panel:#101a2b;--panel2:#14233a;--blue:#278cff;--gold:#f4c45e;--text:#f4f7fc;--muted:#aab7ca;--line:rgba(255,255,255,.1)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#142b4b 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(8,13,24,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;font-weight:850;letter-spacing:.08em}.coin{width:42px;height:42px;border:3px solid var(--blue);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:24px;background:#05080e;box-shadow:0 0 22px #278cff35}.links{display:flex;gap:25px;color:var(--muted);font-size:14px}.links a:hover{color:var(--gold)}
+.hero{padding:94px 0 78px;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 12px var(--gold)}
+h1{font-size:clamp(42px,7vw,76px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.shine{background:linear-gradient(100deg,#fff 10%,#9dcaff 48%,var(--gold) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:18px;color:var(--muted);max-width:620px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{padding:13px 20px;border-radius:12px;font-weight:750;font-size:14px;border:1px solid var(--line);display:inline-flex;justify-content:center}.primary{background:linear-gradient(110deg,var(--blue),#1767cf);color:white;border:0;box-shadow:0 12px 30px #1676e533}.secondary{background:#ffffff08;color:var(--text)}.hero-card{border:1px solid #ffffff1c;border-radius:28px;padding:28px;background:linear-gradient(145deg,#152944,#0c1422 70%);box-shadow:0 25px 80px #0008;position:relative;overflow:hidden}.hero-card:before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;border:1px solid #278cff55;right:-85px;top:-95px;box-shadow:0 0 0 24px #278cff0b,0 0 0 48px #278cff08}.bigcoin{width:170px;height:170px;border-radius:50%;margin:8px auto 24px;background:radial-gradient(circle at 35% 28%,#202b3b,#05070c 68%);border:8px solid var(--gold);outline:5px solid var(--blue);display:grid;place-items:center;color:var(--gold);font-size:100px;font-weight:900;box-shadow:0 0 45px #278cff3b,inset 0 0 25px #f4c45e20}.card-title{text-align:center;font-size:23px;font-weight:850;letter-spacing:.1em}.card-sub{text-align:center;color:var(--muted);font-size:13px;margin-top:3px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:26px}.stat{background:#ffffff08;border:1px solid var(--line);border-radius:13px;padding:12px;text-align:center}.stat b{display:block;color:var(--gold);font-size:16px}.stat span{font-size:11px;color:var(--muted)}
+section{padding:68px 0}.section-head{max-width:680px;margin-bottom:30px}h2{font-size:clamp(28px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:0 0 12px}.section-head p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.feature,.road-card{padding:24px;border-radius:18px;background:linear-gradient(145deg,#121f33,#0d1523);border:1px solid var(--line)}.icon{width:42px;height:42px;border-radius:12px;background:#278cff1c;color:var(--gold);display:grid;place-items:center;font-size:20px;margin-bottom:16px}.feature h3,.road-card h3{margin:0 0 8px;font-size:18px}.feature p,.road-card p{margin:0;color:var(--muted);font-size:14px}
+.status{display:flex;align-items:flex-start;gap:18px;padding:25px;border:1px solid #f4c45e55;background:linear-gradient(110deg,#f4c45e12,#278cff0b);border-radius:18px}.status-mark{flex:0 0 42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#f4c45e20;color:var(--gold);font-size:20px}.status strong{display:block;margin-bottom:5px}.status p{margin:0;color:var(--muted);font-size:14px}
+.roadmap{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.road-card small{color:var(--gold);font-size:11px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+footer{border-top:1px solid var(--line);padding:30px 0 45px;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.disclaimer{max-width:850px;margin-top:14px}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:65px 0 50px;gap:35px}.grid{grid-template-columns:1fr}.roadmap{grid-template-columns:1fr 1fr}.links{gap:13px;font-size:12px}.hero-card{max-width:480px;width:100%;margin:auto}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,1120px)}nav{height:66px}.links a:nth-child(2){display:none}.roadmap{grid-template-columns:1fr}.bigcoin{width:140px;height:140px;font-size:82px}.stats{gap:6px}.stat{padding:9px 5px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home"><span class="coin">S</span><span>SAHALCOIN</span></a>
+<div class="links"><a href="#vision">Vision</a><a href="#utility">Utility</a><a href="#roadmap">Roadmap</a><a href="#status">Status</a></div>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="home">
+<div>
+<div class="eyebrow"><span class="dot"></span> An early-stage blockchain project</div>
+<h1><span class="shine">A smarter path</span><br>to digital possibilities.</h1>
+<p class="lead">SAHALCOIN (SHC) is an early-stage project exploring digital payments, learning rewards and blockchain participation through careful, transparent development.</p>
+<div class="actions"><a class="btn primary" href="#vision">Explore the vision</a><a class="btn secondary" href="#status">Project status</a></div>
+</div>
+<div class="hero-card">
+<div class="bigcoin">S</div>
+<div class="card-title">SAHALCOIN</div><div class="card-sub">THE SHC PROJECT</div>
+<div class="stats"><div class="stat"><b>SHC</b><span>Proposed ticker</span></div><div class="stat"><b>3T</b><span>Planned initial supply</span></div><div class="stat"><b>Early</b><span>Development stage</span></div></div>
+</div>
+</div>
+<section id="vision"><div class="wrap">
+<div class="section-head"><div class="eyebrow">The vision</div><h2>Technology with a useful purpose.</h2><p>We want to explore practical ways blockchain technology could support everyday digital experiences. The project will move forward through learning, testing and transparent updates.</p></div>
+<div class="grid">
+<article class="feature"><div class="icon">↗</div><h3>Digital payments</h3><p>Explore how digital tokens can support simple transfers and payment experiences, subject to future design and review.</p></article>
+<article class="feature"><div class="icon">✦</div><h3>Learning rewards</h3><p>Study reward models that recognise learning progress without promising income or financial returns.</p></article>
+<article class="feature"><div class="icon">◇</div><h3>Network participation</h3><p>Learn how blockchain networks validate transactions and how participation incentives can be designed responsibly.</p></article>
+</div></div></section>
+<section id="utility"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Project principles</div><h2>Build carefully. Explain clearly.</h2><p>Trust starts with honest information about what exists today—and what is still being explored.</p></div>
+<div class="grid">
+<article class="feature"><div class="icon">✓</div><h3>Test before launch</h3><p>Use local and public test networks to learn and check contract behaviour before considering any production deployment.</p></article>
+<article class="feature"><div class="icon">◎</div><h3>Clear communication</h3><p>Publish understandable documentation, project status and changes as development progresses.</p></article>
+<article class="feature"><div class="icon">⌁</div><h3>Safety first</h3><p>No promises of profit, no pressure to buy, and no requests for wallet passwords or recovery phrases.</p></article>
+</div></div></section>
+<section id="status"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Current status</div><h2>What exists right now.</h2></div>
+<div class="status"><div class="status-mark">!</div><div><strong>Prototype stage — not publicly launched</strong><p>The SAHALCOIN smart contract has been compiled and tested in Remix's local virtual machine. It has not been deployed to Polygon mainnet or made available for public trading. A local test token has no market price or real monetary value.</p></div></div>
+</div></section>
+<section id="roadmap"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Roadmap</div><h2>One milestone at a time.</h2><p>These are development goals, not guarantees or launch dates.</p></div>
+<div class="roadmap">
+<article class="road-card"><small>01 · In progress</small><h3>Learn & test</h3><p>Check contract functions and understand token behaviour in a safe test environment.</p></article>
+<article class="road-card"><small>02 · Planned</small><h3>Documentation</h3><p>Prepare clear technical notes, token details and project policies.</p></article>
+<article class="road-card"><small>03 · Planned</small><h3>Public testnet</h3><p>Review whether a public testnet trial is appropriate, with independent technical oversight.</p></article>
+<article class="road-card"><small>04 · Future review</small><h3>Responsible next steps</h3><p>Assess security, legal requirements and community needs before any mainnet decision.</p></article>
+</div></div></section>
+</main>
+<footer><div class="wrap">
+<div class="foot"><div class="brand"><span class="coin">S</span><span>SAHALCOIN</span></div><div>© 2026 SAHALCOIN project · Early-stage concept</div></div>
+<p class="disclaimer">Important: SHC is currently a development/test token, not an investment product or a publicly traded asset. No token sale, price, profit, listing or launch is being offered or promised. Do not send money or share wallet credentials. Project details may change as development and independent review continue.</p>
+</div></footer>
+</body></html>
